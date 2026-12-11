@@ -235,7 +235,7 @@ sections:
       title: Contact
       subtitle:
       text: |-
-        Please leave a message if you have any questions.
+        I expect to graduate in May 2027, or by August 2027 at the latest. My RPI email will remain active for only one month after graduation. Please use [liangyuxuan516@gmail.com](mailto:liangyuxuan516@gmail.com) to reach me after I graduate.
       # Contact (add or remove contact options as necessary)
       email: liangy15@rpi.edu
       # phone: 888 888 88 88
@@ -270,14 +270,9 @@ sections:
       #     link: 'https://zoom.com'
       # Automatically link email and phone or display as text?
       autolink: true
-      # Email form provider
+      # GitHub Pages does not handle form submissions; use the email links above.
       form:
-        provider: netlify
-        formspree:
-          id:
-        netlify:
-          # Enable CAPTCHA challenge to reduce spam?
-          captcha: false
+        provider: ''
     design:
       columns: '2'
 ---
