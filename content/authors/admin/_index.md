@@ -38,7 +38,7 @@ interests:
 # Education to show in About widget
 education:
   courses:
-    - course: Ph.D. Student in Biomedical Engineering
+    - course: Ph.D. Candidate in Biomedical Engineering
       institution: Rensselaer Polytechnic Institute
       year: 2022-present
     - course: B.Sc. in Physics
@@ -113,7 +113,7 @@ social:
   # and uncomment the lines below.
   - icon: cv
     icon_pack: ai
-    link: uploads/Liang_Y_CV_202603.pdf
+    link: uploads/Liang_Y_CV_202612.pdf
 
 # Highlight the author in author lists? (true/false)
 highlight_name: true
