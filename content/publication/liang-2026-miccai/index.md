@@ -6,7 +6,7 @@ authors:
 - Ge Wang
 - Pingkun Yan
 date: '2027-01-01'
-publishDate: '2026-11-21T10:03:58.815733Z'
+publishDate: '2026-12-15T00:04:00.463435Z'
 publication_types:
 - paper-conference
 publication: '*Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026*, Lecture Notes in Computer Science, vol 16887: 397--407'

@@ -10,7 +10,7 @@ authors:
 - Bruno De Man
 - Ge Wang
 date: '2026-01-01'
-publishDate: '2026-11-21T10:03:58.803439Z'
+publishDate: '2026-12-15T00:04:00.456268Z'
 publication_types:
 - article-journal
 publication: '*IEEE Transactions on Radiation and Plasma Medical Sciences*, 10(3): 359-370'

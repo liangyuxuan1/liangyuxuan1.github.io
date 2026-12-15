@@ -8,7 +8,7 @@ authors:
 - Xavier R. Intes
 - Ge Wang
 date: '2024-01-01'
-publishDate: '2026-11-21T10:03:58.798672Z'
+publishDate: '2026-12-15T00:04:00.452606Z'
 publication_types:
 - paper-conference
 publication: '*Developments in X-Ray Tomography XV*, 13152: 131521L'
