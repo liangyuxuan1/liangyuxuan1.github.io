@@ -8,7 +8,7 @@ authors:
 - Wenxiang Cong
 - Ge Wang
 date: '2022-03-01'
-publishDate: '2026-11-21T10:03:58.773707Z'
+publishDate: '2026-12-15T00:04:00.433448Z'
 publication_types:
 - article-journal
 publication: '*Physics in Medicine & Biology*, 67(7): 074001'
@@ -39,5 +39,5 @@ abstract: Objective. The phase function is a key element of a light propagation 
 links:
 - name: URL
   url: https://dx.doi.org/10.1088/1361-6560/ac5b21
-featured: false
+featured: true
 ---

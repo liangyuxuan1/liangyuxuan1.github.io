@@ -6,7 +6,7 @@ authors:
 - Pingkun Yan
 - Ge Wang
 date: '2024-02-01'
-publishDate: '2026-11-21T10:03:58.780163Z'
+publishDate: '2026-12-15T00:04:00.438953Z'
 publication_types:
 - article-journal
 publication: '*Visual Computing for Industry, Biomedicine, and Art*, 7(4): 074001'
@@ -26,5 +26,5 @@ abstract: Flipover, an enhanced dropout technique, is introduced to improve the 
 links:
 - name: URL
   url: https://vciba.springeropen.com/articles/10.1186/s42492-024-00153-y
-featured: false
+featured: true
 ---
